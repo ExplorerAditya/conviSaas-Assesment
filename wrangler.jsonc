@@ -1,5 +1,7 @@
 {
-  "name": "deploy-worker-assesment",
+  "name": "convisaas-assessment",
   "compatibility_date": "2026-02-11",
-  "main": "index.html"
+  "assets": {
+    "directory": "./"
+  }
 }
